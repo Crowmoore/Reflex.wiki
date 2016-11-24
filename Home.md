@@ -27,7 +27,7 @@ The Hardcore mode utilizes the same gameplay mechanics but without any visual ou
 
 The available soundsets are Frequencies, Farm Animals, Vinyl Drums and Grand Piano. The sounds for the sets were collected from different royalty free soundpacks found around the internet.
 
-The 3 music tracks are from an artist called A Drop A Day who advertised his music on Reddit and urged developers to use his music on their games free of charge. In order to give the artist the credit they deserve, the song that is currently playing is displayed at the bottom of the main menu and also mentioned in the Reflex's Google Play Store page.
+The 3 music tracks are from an artist called A Drop A Day who advertised his music on Reddit and urged developers to use his music on their games free of charge. In order to give the artist the credit they deserve, the song that is currently playing is displayed at the bottom of the main menu and also mentioned in the Reflex's Google Play Store page. You can check out his work at his [Soundcloud page](https://soundcloud.com/adrop_aday)
 
 Achievements and leaderboards for this game were implemented with Google Play Game Services API.
 
