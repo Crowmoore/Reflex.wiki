@@ -2,7 +2,7 @@
 
 ## Overview
 
-Reflex is a simple and fast-paced Android game where the player must hit the colored buttons in correct order, not unlike the classic Simon Says. The time interval between the given commands keeps shrinking rapidly towards the game's maximum speed. Each button makes a distinct sound on activation. Learning the sounds is a key to master the game's Hardcore mode where the player must rely on his/hers hearing and memory, as the game offers no visual indication on what button to press next. This game was created as a part of Mobile Project -course at JAMK University of Applied Sciences and it was published in October 25th 2016.
+Reflex is a simple and fast-paced Android game where the player must hit the colored buttons in correct order, not unlike the classic Simon Says. The time interval between the given commands keeps shrinking rapidly towards the game's maximum speed. Each button makes a distinct sound on activation. Learning the sounds is a key to master the game's Hardcore mode where the player must rely on his/hers hearing and memory, as the game offers no visual indication on what button to press next. This game was created as a part of Mobile Project -course at JAMK University of Applied Sciences and it was published in October 25th 2016. Download from [Play Store](https://play.google.com/store/apps/details?id=fi.crowmoore.reflextester)
 
 ## Creator
 
