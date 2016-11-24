@@ -38,6 +38,19 @@ Achievements and leaderboards for this game were implemented with Google Play Ga
 * Gimp 2.8.16 for Google Play Store promotional images
 * Audacity 2.1.0 for audio editing
 
+## Dependencies
+
+* appcompat-v7 25.0.0 for supporting older Android versions
+* play-services 9.8.00 for achievements and leaderboards
+* multidex 1.0.1 for handling the 64k method limit of Android app build architecture
+* firebase-ads 9.6.1 for AdMod ads
+* firebase-core 9.6.1 for Firebase Analytics functionality
+* BaseGameUtils support library for easily manage Google API client connections
+
+## Storing data
+
+The player statistics and settings are stored in the devices Shared Preferences. So if the player uninstalls the game they will lose that data, but the achievement and leaderboard data will be available as those are stored in the Google Play Game Services. There was an option to use the free database provided by Firebase but I never got around to implement it as I figured that the data was not crucial in any way.
+
 ## Screenshots
 
 Main menu  
