@@ -21,6 +21,23 @@ I had 2 main objectives during this project. First was to learn as much as possi
 * 3 original tracks from A Drop A Day
 * Statistics tracking e.g. highscores, games played and average reaction times
 
+The Regular game mode consists of four colored buttons that highlight themselves one after another and plays the distinct sound linked to that button. The goal of the game is to tap the buttons in correct order, as long as possible. The time interval between the highlight decrements evenly towards a set point which is considered the maximum speed of the game. The first incorrect tap ends the game and displays a score dialog with information like score, average reaction time and the number of taps.
+
+The Hardcore mode utilizes the same gameplay mechanics but without any visual output. All buttons are the same and the only indication of what button to press is the distinct sound that each button makes. The maximum speed in Hardcore is slightly slower than in Regular mode, but it is still an extreme challenge.
+
+The available soundsets are Frequencies, Farm Animals, Vinyl Drums and Grand Piano. The sounds for the sets were collected from different royalty free soundpacks found around the internet.
+
+The 3 music tracks are from an artist called A Drop A Day who advertised his music on Reddit and urged developers to use his music on their games free of charge. In order to give the artist the credit they deserve, the song that is currently playing is displayed at the bottom of the main menu and also mentioned in the Reflex's Google Play Store page.
+
+Achievements and leaderboards for this game were implemented with Google Play Game Services API.
+
+## Tools
+
+* Android Studio 2.2 for development
+* Inkscape 0.91 for graphical assets
+* Gimp 2.8.16 for Google Play Store promotional images
+* Audacity 2.1.0 for audio editing
+
 ## Screenshots
 
 Main menu  
