@@ -45,7 +45,11 @@ Achievements and leaderboards for this game were implemented with Google Play Ga
 * multidex 1.0.1 for handling the 64k method limit of Android app build architecture
 * firebase-ads 9.6.1 for AdMod ads
 * firebase-core 9.6.1 for Firebase Analytics functionality
-* BaseGameUtils support library for easily manage Google API client connections
+* BaseGameUtils support library to easily manage Google API client connections
+
+## Support
+
+Minimum Android version for Reflex to work is Android 4.1 Jelly Bean. I did notice some minor graphical glitches with the older versions, probably due to the usage of SVG graphics, but nothing game breaking. The easy way out would have been to set the minimum required version to Android 5.0 Lollipop, but as there are still a huge amount of 4.X devices out there I wanted to include them in hopes for a larger possible user base.
 
 ## Storing data
 
