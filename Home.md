@@ -70,6 +70,41 @@ The player statistics and settings are stored in the devices Shared Preferences.
 
 <img src="http://i.imgur.com/rXXJxUv.png" alt="UML diagram">
 
+## Testing
+
+Testing for this game was done by selected group of alpha/beta testers. Due to the usage of Firebase, the causes for errors and crashes were extremely easy to identify and fix. When the app crashed, the stacktrace was almost immediately available in Firebase, so I just checked the crash reports regularly or when a tester reported the crash directly to me in our chat.  
+Luckily I had excellent testers who were determined to break the app. Because of this, the app has not crashed once since release.
+
+## Publishing
+
+As I mentioned above, I went through alpha and beta stages before publishing the app. I started closed alpha test after 3 days of developing, when all the main components were in place. After I had made all the graphics and features I had planned for the game I moved it to closed beta phase. This was the phase where I tried to eliminate the remaining bugs and errors. When no more crashes were being reported, I thought "well I guess this is it then" and released the app.  
+I made 1 small change after the release when a user reported that he could not see a certain button in one of the dialogs. I tried to reproduce the issue with emulators, but to no avail. So I made a small layout change that fixed the issue. I haven't had any error reports after that.
+
+## Problems encountered during development
+
+Main thing that caused some hair loss during development was the support for different screen sizes and resolutions. I think I spent a good 20-25 work hours figuring the correct way to support different devices. I ended up making 4 custom layouts that seemed to work in most of the devices I emulated. But in my opinion it's pretty much impossible to make sure the app works in every single Android device in the supported API range.  
+
+Another thing that took some time to figure out was the API client. I tried a number of different approaches to get the client to behave as expected in different parts of the app. I ended up making a singleton class that would hold an instance of the API client across the application. This approach seemed to work extremely well, the user is logged in during startup, the client instance is managed by the singleton class and called when necessary.
+
+## Time investment
+
+|Week|Topic|Hours|
+|----|-----|-----|
+|39|Main activity, game activities, options and logics behind them|30|
+|39|Simple placeholder graphics and sounds|3|
+|40|Google and Firebase API implementation.|15|
+|40|Vector graphics support. Creating the graphics, including graphics for leaderboards and first batch of achievements|8|
+|40|Leaderboards and achievements implementation|10|
+|40|Started closed alpha program and invited testers|5|
+|40|Scoring system revamp. Separate classes for scores, achievement managing and reaction time calculations|15|
+|41|Bug smashing and code cleanup|10|
+|41|Ensured sufficient error handling is in place. Beta phase started|8|
+|41|Tried to compose music, but after realizing (once again) that I suck at it, contacted an actual artist|15|
+|42|Support for different screen sizes and resolutions. Bug fixes and cleanup|30|
+|43|Final fixes and release|5|
+
+Total time invested ~154 hours.
+
 ## Screenshots
 
 |Main menu|Statistics|Regular mode|
