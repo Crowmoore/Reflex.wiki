@@ -68,7 +68,7 @@ The player statistics and settings are stored in the devices Shared Preferences.
 
 ## Class Diagram
 
-<img src="http://imgur.com/a/0RK14" alt="UML diagram">
+<img src="http://imgur.com/rXXJxUv" alt="UML diagram">
 
 ## Screenshots
 
