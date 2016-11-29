@@ -72,12 +72,7 @@ The player statistics and settings are stored in the devices Shared Preferences.
 
 ## Screenshots
 
-Main menu  
-<img src="https://lh3.googleusercontent.com/WZA94jigiF4jc9F0OC37ogjWCqnyS0Cm3E01L_l38zR_b2oNWT9iDeKUphRvbm105BY=h900-rw" width="200" alt="main menu">
-
-Statistics  
-<img src="https://lh3.googleusercontent.com/49IvZVKRVk-Lo_BxzELIdfOeS3zHwfVKM1exmfXrYlPRBwI6LKtDUDtnHMzNYkHCedQ=h900-rw" width="200" alt="statistics">
-
-Regular mode  
-<img src="https://lh3.googleusercontent.com/PbsbdZf--Dp63v82IVEg2fWoS1a0aKX1qdUo60CNoZj2gfxQ7vK6I45rvxeZBJSRaA=h900-rw" width="200" alt="regular mode">
+|Main menu|Statistics|Regular mode|
+|---------|----------|------------|  
+|<img src="https://lh3.googleusercontent.com/WZA94jigiF4jc9F0OC37ogjWCqnyS0Cm3E01L_l38zR_b2oNWT9iDeKUphRvbm105BY=h900-rw" width="200" alt="main menu">|<img src="https://lh3.googleusercontent.com/49IvZVKRVk-Lo_BxzELIdfOeS3zHwfVKM1exmfXrYlPRBwI6LKtDUDtnHMzNYkHCedQ=h900-rw" width="200" alt="statistics">|<img src="https://lh3.googleusercontent.com/PbsbdZf--Dp63v82IVEg2fWoS1a0aKX1qdUo60CNoZj2gfxQ7vK6I45rvxeZBJSRaA=h900-rw" width="200" alt="regular mode">|
 
