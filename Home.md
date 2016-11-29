@@ -12,6 +12,10 @@ I, Joel Kortelainen, am a 3rd year software engineering student at JAMK Universi
 
 I had 2 main objectives during this project. First was to learn as much as possible about Android Development through coding. Second was to familiarize myself to Google Play Store publishing workflow, Play Game Services and API usage as well as to services like Firebase and AdMob. I would say that these objectives were met and future Android projects should be fairly easy to get up and running.
 
+## Target Audience
+
+Due to the simple and casual nature of the game, the target audience includes gamers of all ages and people with competitive mindset who like to challenge themselves as well as their friends.
+
 ## Features
 
 * Regular and Hardcore game modes
@@ -31,6 +35,8 @@ The 3 music tracks are from an artist called A Drop A Day who advertised his mus
 
 Achievements and leaderboards for this game were implemented with Google Play Game Services API.
 
+Admob is my preferred ad provider. I tried to find a spot for the ad that would be as unobtrucive as possible. And I believe I achieved that by showing it at the bottom part of the screen during gameplay. There should be no rage inducing misclicks.
+
 ## Tools
 
 * Android Studio 2.2 for development
@@ -45,15 +51,24 @@ Achievements and leaderboards for this game were implemented with Google Play Ga
 * multidex 1.0.1 for handling the 64k method limit of Android app build architecture
 * firebase-ads 9.6.1 for AdMod ads
 * firebase-core 9.6.1 for Firebase Analytics functionality
+* Vector Drawables library for SVG graphics support
 * BaseGameUtils support library to easily manage Google API client connections
+
+## Graphics
+
+I decided to use SVG graphics in this project mainly because I figured it would be a more straightforward process to import graphics for different screen sizes and resolutions. This turned out to be a good solutions as I could create the graphics in Inkscape and from Android Studio I could import the said graphics in different sizes without any loss in quality.
 
 ## Support
 
-Minimum Android version for Reflex to work is Android 4.1 Jelly Bean. I did notice some minor graphical glitches with the older versions, probably due to the usage of SVG graphics, but nothing game breaking. The easy way out would have been to set the minimum required version to Android 5.0 Lollipop, but as there are still a huge amount of 4.X devices out there I wanted to include them in hopes for a larger possible user base.
+Minimum Android version for Reflex to work is Android 4.1 Jelly Bean. I did notice some minor graphical glitches with the versions older than Android 5.0 Lollipop, probably due to the usage of SVG graphics, but nothing game breaking. The easy way out would have been to set the minimum required version to Android 5.0 Lollipop, but as there are still a huge amount of 4.X devices out there I wanted to include them in hopes for a larger possible user base.
 
 ## Storing data
 
 The player statistics and settings are stored in the devices Shared Preferences. So if the player uninstalls the game they will lose that data, but the achievement and leaderboard data will be available as those are stored in the Google Play Game Services. There was an option to use the free database provided by Firebase but I never got around to implement it as I figured that the data was not crucial in any way.
+
+## Class Diagram
+
+<img src="http://imgur.com/a/0RK14" alt="UML diagram">
 
 ## Screenshots
 
