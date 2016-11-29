@@ -58,6 +58,12 @@ Admob is my preferred ad provider. I tried to find a spot for the ad that would 
 
 I decided to use SVG graphics in this project mainly because I figured it would be a more straightforward process to import graphics for different screen sizes and resolutions. This turned out to be a good solutions as I could create the graphics in Inkscape and from Android Studio I could import the said graphics in different sizes without any loss in quality.
 
+## Screenshots
+
+|Main menu|Statistics|Regular mode|
+|---------|----------|------------|  
+|<img src="https://lh3.googleusercontent.com/WZA94jigiF4jc9F0OC37ogjWCqnyS0Cm3E01L_l38zR_b2oNWT9iDeKUphRvbm105BY=h900-rw" width="200" alt="main menu">|<img src="https://lh3.googleusercontent.com/49IvZVKRVk-Lo_BxzELIdfOeS3zHwfVKM1exmfXrYlPRBwI6LKtDUDtnHMzNYkHCedQ=h900-rw" width="200" alt="statistics">|<img src="https://lh3.googleusercontent.com/PbsbdZf--Dp63v82IVEg2fWoS1a0aKX1qdUo60CNoZj2gfxQ7vK6I45rvxeZBJSRaA=h900-rw" width="200" alt="regular mode">|
+
 ## Support
 
 Minimum Android version for Reflex to work is Android 4.1 Jelly Bean. I did notice some minor graphical glitches with the versions older than Android 5.0 Lollipop, probably due to the usage of SVG graphics, but nothing game breaking. The easy way out would have been to set the minimum required version to Android 5.0 Lollipop, but as there are still a huge amount of 4.X devices out there I wanted to include them in hopes for a larger possible user base.
@@ -105,9 +111,8 @@ Another thing that took some time to figure out was the API client. I tried a nu
 
 Total time invested ~154 hours.
 
-## Screenshots
+## Final words
 
-|Main menu|Statistics|Regular mode|
-|---------|----------|------------|  
-|<img src="https://lh3.googleusercontent.com/WZA94jigiF4jc9F0OC37ogjWCqnyS0Cm3E01L_l38zR_b2oNWT9iDeKUphRvbm105BY=h900-rw" width="200" alt="main menu">|<img src="https://lh3.googleusercontent.com/49IvZVKRVk-Lo_BxzELIdfOeS3zHwfVKM1exmfXrYlPRBwI6LKtDUDtnHMzNYkHCedQ=h900-rw" width="200" alt="statistics">|<img src="https://lh3.googleusercontent.com/PbsbdZf--Dp63v82IVEg2fWoS1a0aKX1qdUo60CNoZj2gfxQ7vK6I45rvxeZBJSRaA=h900-rw" width="200" alt="regular mode">|
+I'm extremely happy of how the app turned out. Reflex has been, at the time of writing, out for about a month and it hasn't crashed once. So that's a good sign in my books. Taken that I started working on Reflex after just 3 weeks of Android programming, there were lots and lots of learning involved. If I would choose to create this app again, I think the time investment would be about a third of what it was the first time around.  
+Developing Reflex was mainly a very fun process and I think I'm going to continue developing games for Android. But next time I think I'm going to take the Unity approach, just to see how much it differs from what I've been used to.
 
